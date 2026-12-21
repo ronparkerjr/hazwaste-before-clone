@@ -1,0 +1,9 @@
+# Transcribed from the captured robots.pdf rendering (Dec 21, 2026).
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://hazwastesolutions.com/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
